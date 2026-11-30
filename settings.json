@@ -1,0 +1,8 @@
+{
+    "group_name": "Abc",
+    "gemini_api_key": "AQ.Ab8RN6LM1btSmnBTRvBdMXhNQP0oY5sOqaqvqUbf1aqBaYMDlg",
+    "gemini_model": "gemini-2.0-flash",
+    "poll_interval": 10,
+    "chrome_profile_dir": "c:\\Users\\Sreeshanth\\AppData\\Local\\Google\\Chrome\\User Data",
+    "headless_browser": false
+}

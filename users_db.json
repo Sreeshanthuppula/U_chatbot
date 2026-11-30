@@ -1,0 +1,30 @@
+{
+    "sreeshanth_u": {
+        "salt": "proto_salt_2026",
+        "password_hash": "53bc0bdea1a40e68328ffae12633f6c60cfdd840706ec6911c5ca3a39c6c534e",
+        "username": "sreeshanth_u",
+        "email": "sreeshanth.candidate@example.com",
+        "account_type": "Student (Pro Tier)"
+    },
+    "alex_tutor": {
+        "salt": "proto_salt_2026",
+        "password_hash": "bdaf61f2716411cfac04bca9285fbe375371005ef054ae26bc5404af69cb5a54",
+        "username": "alex_tutor",
+        "email": "alex.morgan@evaluator.edu",
+        "account_type": "Tutor / Evaluator"
+    },
+    "sreeshanth": {
+        "salt": "96126490711b47128b6b98ae73d1b288",
+        "password_hash": "afa027f6ac6154c2c310f98358be5b85a4130c7813b7824c714077d75a1c2a3c",
+        "username": "sreeshanth",
+        "email": "uppulasreeshanth1@gmail.com",
+        "role": "Student (Pro)"
+    },
+    "chintu": {
+        "salt": "52f6961dd4fc474ea3c640a07579fae7",
+        "password_hash": "bd94cdc161df90cf0a3b29d67d8111fcc320cc92bd98971a1e2c24ecd3bf0ca7",
+        "username": "chintu",
+        "email": "uppulasreeshanth@gmail.com",
+        "role": "Student (Pro)"
+    }
+}
