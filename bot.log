@@ -1,0 +1,916 @@
+2026-11-20 22:37:28,184 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 22:37:28,189 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 22:40:06,326 [INFO] [Boot] Login cancelled — exiting.
+2026-11-20 22:40:37,955 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 22:40:37,965 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 22:42:16,925 [INFO] [Boot] Login cancelled — exiting.
+2026-11-20 22:42:42,597 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 22:42:42,601 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 22:44:59,173 [INFO] [Boot] Login cancelled — exiting.
+2026-11-20 22:45:31,985 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 22:45:31,988 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 22:45:51,276 [INFO] [Boot] Login cancelled — exiting.
+2026-11-20 22:46:02,742 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 22:46:02,747 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 22:51:47,125 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 22:51:47,133 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 22:51:53,035 [INFO] [Boot] Login cancelled — exiting.
+2026-11-20 22:52:06,815 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 22:52:06,826 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 22:52:51,626 [INFO] [Boot] Login cancelled — exiting.
+2026-11-20 23:05:10,393 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 23:05:10,397 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 23:05:54,864 [INFO] [Boot] Login cancelled — exiting.
+2026-11-20 23:15:10,151 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-20 23:15:10,164 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-20 23:15:40,102 [INFO] [Boot] Login cancelled — exiting.
+2026-11-21 00:41:12,720 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 00:41:12,724 [INFO] [Auth] Loaded 2 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 00:42:26,440 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-489CAFFAC7
+2026-11-21 00:42:26,442 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 00:50:03,873 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 00:50:03,878 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 00:50:19,946 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 00:50:19,967 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-CDBE018CDD
+2026-11-21 00:50:19,968 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 00:57:54,271 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 00:57:54,306 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 00:58:54,366 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 00:58:54,373 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 00:59:13,906 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 00:59:13,927 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-520644A78A
+2026-11-21 00:59:13,930 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 01:03:58,204 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:03:58,213 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:04:15,462 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:04:15,467 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:04:30,279 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 01:04:30,296 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-9B41120BAE
+2026-11-21 01:04:30,318 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 01:06:05,161 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:06:05,169 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:06:17,243 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 01:06:17,262 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-C8E1F357A3
+2026-11-21 01:06:17,264 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 01:08:43,833 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:08:43,838 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:08:58,636 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 01:08:58,656 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-EE4CB2349D
+2026-11-21 01:08:58,659 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 01:09:35,800 [INFO] [Settings] Saved.
+2026-11-21 01:09:35,802 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:11:53,788 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:11:53,792 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:12:01,924 [INFO] [Boot] Login cancelled — exiting.
+2026-11-21 01:13:56,451 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:13:56,807 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:14:11,608 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 01:14:11,628 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-34FB1F1881
+2026-11-21 01:14:11,631 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:14:23,109 [INFO] [Monitor] Starting for group: 'gup gup guys'
+2026-11-21 01:14:37,690 [INFO] [WA] Chrome started.
+2026-11-21 01:14:39,272 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:15:11,367 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:15:57,599 [ERROR] [WA] Could not find the search box.
+2026-11-21 01:17:48,723 [INFO] [Space] Created: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_My_Assignment_20261121_011748
+2026-11-21 01:17:48,756 [INFO] [Space] Report saved → C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_My_Assignment_20261121_011748\Assignment_Report.md
+2026-11-21 01:18:45,799 [INFO] [Settings] Saved.
+2026-11-21 01:18:45,802 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:18:54,871 [INFO] [Monitor] Starting for group: 'hrishi karthik'
+2026-11-21 01:18:56,379 [INFO] [WA] Chrome started.
+2026-11-21 01:18:58,139 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:19:01,391 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:19:35,222 [ERROR] [WA] Failed to open group 'hrishi karthik': Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=157.0.8103.79); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607037f0f]
+	(No symbol) [0x7ff607049269]
+	(No symbol) [0x7ff607072576]
+	(No symbol) [0x7ff60707692f]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 01:20:29,975 [INFO] [Settings] Saved.
+2026-11-21 01:20:29,976 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 01:20:32,822 [INFO] [Monitor] Starting for group: 'abc'
+2026-11-21 01:20:34,265 [INFO] [WA] Chrome started.
+2026-11-21 01:20:35,105 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:20:38,691 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:20:44,766 [ERROR] [WA] Fatal error: 'NoneType' object has no attribute 'is_displayed'
+Traceback (most recent call last):
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 738, in run
+    if not self._open_group():
+           ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 665, in _open_group
+    search = WebDriverWait(self._driver, self.SEARCH_TIMEOUT).until(
+        EC.element_to_be_clickable((By.CSS_SELECTOR, selector))
+    )
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 519, in _predicate
+    element = visibility_of(target)(driver)
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 212, in _predicate
+    return _element_if_visible(element)
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 227, in _element_if_visible
+    return element if element.is_displayed() == visibility else False
+                      ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'is_displayed'
+2026-11-21 01:20:57,783 [INFO] [Settings] Saved.
+2026-11-21 01:20:57,785 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 01:21:00,759 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:21:02,207 [INFO] [WA] Chrome started.
+2026-11-21 01:21:04,130 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:21:06,576 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:21:42,175 [INFO] [WA] Opened group: 'Abc'
+2026-11-21 01:22:40,545 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60673): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3e1a9ee74542476cc5a4ab61fa99a946
+2026-11-21 01:22:44,629 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60673): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3e1a9ee74542476cc5a4ab61fa99a946
+2026-11-21 01:22:48,695 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=60673): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/3e1a9ee74542476cc5a4ab61fa99a946
+2026-11-21 01:23:49,363 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:23:50,746 [INFO] [WA] Chrome started.
+2026-11-21 01:23:52,765 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:23:55,631 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:24:12,294 [WARNING] Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-11-21 01:24:12,296 [ERROR] [WA] Failed to open group 'Abc': Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff6075da76d]
+	(No symbol) [0x7ff60705c9c4]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 01:30:08,338 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:30:08,577 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:30:22,372 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 01:30:22,398 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-9391123EE9
+2026-11-21 01:30:22,404 [INFO] [AI] No API key — running in demo mode.
+2026-11-21 01:36:33,485 [INFO] [Settings] Saved.
+2026-11-21 01:36:33,488 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:36:35,333 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:36:36,619 [INFO] [WA] Chrome started.
+2026-11-21 01:36:37,563 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:36:41,082 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:37:26,939 [ERROR] [WA] Could not find the search box.
+2026-11-21 01:37:41,559 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:37:42,805 [INFO] [WA] Chrome started.
+2026-11-21 01:37:43,875 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:37:44,074 [WARNING] Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-11-21 01:37:44,077 [ERROR] [WA] Fatal error: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff6075da76d]
+	(No symbol) [0x7ff60705c9c4]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 737, in run
+    self._load_whatsapp()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 645, in _load_whatsapp
+    WebDriverWait(self._driver, self.LOAD_TIMEOUT).until(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        EC.presence_of_element_located((By.CSS_SELECTOR, self._CSS_SIDE_PANEL))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 96, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 1011, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff6075da76d]
+	(No symbol) [0x7ff60705c9c4]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 01:37:48,182 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51564): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/392aac93dabd606bc1414f795fa422f1
+2026-11-21 01:37:52,255 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51564): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/392aac93dabd606bc1414f795fa422f1
+2026-11-21 01:37:56,332 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51564): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/392aac93dabd606bc1414f795fa422f1
+2026-11-21 01:38:03,275 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:38:04,704 [INFO] [WA] Chrome started.
+2026-11-21 01:38:13,362 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:38:17,738 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:38:22,582 [WARNING] Connection pool is full, discarding connection: localhost. Connection pool size: 1
+2026-11-21 01:38:22,583 [ERROR] [WA] Failed to open group 'Abc': Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff6075da76d]
+	(No symbol) [0x7ff60705c9c4]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 01:38:29,373 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:38:29,617 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:38:46,023 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 01:38:46,064 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-30DEA169A0
+2026-11-21 01:38:46,065 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:38:56,019 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:38:57,358 [INFO] [WA] Chrome started.
+2026-11-21 01:38:58,382 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:39:01,665 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:39:47,541 [ERROR] [WA] Could not find the search box.
+2026-11-21 01:39:53,185 [INFO] [Space] Created: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_a_20261121_013953
+2026-11-21 01:39:53,190 [INFO] [Space] Report saved → C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_a_20261121_013953\Assignment_Report.md
+2026-11-21 01:40:21,943 [INFO] [Space] Created: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_a_20261121_014021
+2026-11-21 01:40:21,947 [INFO] [Space] Report saved → C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_a_20261121_014021\Assignment_Report.md
+2026-11-21 01:40:22,751 [INFO] [Space] Created: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_a_20261121_014022
+2026-11-21 01:40:22,757 [INFO] [Space] Report saved → C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\assignment_spaces\CAND-SREESHANTH_a_20261121_014022\Assignment_Report.md
+2026-11-21 01:41:31,986 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:41:32,192 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:41:49,819 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 01:41:49,965 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 01:42:04,140 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 01:42:04,160 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-F69DDE6941
+2026-11-21 01:42:04,163 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:42:07,408 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:42:08,781 [INFO] [WA] Chrome started.
+2026-11-21 01:42:09,787 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:42:13,128 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:42:59,210 [ERROR] [WA] Could not find the search box.
+2026-11-21 01:43:05,431 [INFO] [Settings] Saved.
+2026-11-21 01:43:05,432 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:43:08,171 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:43:09,568 [INFO] [WA] Chrome started.
+2026-11-21 01:43:10,365 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:43:12,585 [ERROR] [WA] Fatal error: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=157.0.8103.79)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607030700]
+	(No symbol) [0x7ff607072526]
+	(No symbol) [0x7ff60707692f]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 737, in run
+    self._load_whatsapp()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 645, in _load_whatsapp
+    WebDriverWait(self._driver, self.LOAD_TIMEOUT).until(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        EC.presence_of_element_located((By.CSS_SELECTOR, self._CSS_SIDE_PANEL))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 96, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 1011, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=157.0.8103.79)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607030700]
+	(No symbol) [0x7ff607072526]
+	(No symbol) [0x7ff60707692f]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 01:43:16,792 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:43:18,273 [INFO] [WA] Chrome started.
+2026-11-21 01:43:19,252 [INFO] [WA] Waiting for WhatsApp Web (QR scan on first run)…
+2026-11-21 01:43:39,130 [INFO] [WA] WhatsApp Web ready.
+2026-11-21 01:44:28,547 [INFO] [WA] Opened group: 'Abc'
+2026-11-21 01:47:59,461 [INFO] [Settings] Saved.
+2026-11-21 01:47:59,463 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:52:05,093 [INFO] [Settings] Saved.
+2026-11-21 01:52:05,094 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 01:52:29,429 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63916): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/e92c8778b0349de92ca6f14baefd857a
+2026-11-21 01:52:33,549 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63916): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/e92c8778b0349de92ca6f14baefd857a
+2026-11-21 01:52:37,674 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=63916): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/e92c8778b0349de92ca6f14baefd857a
+2026-11-21 01:52:52,583 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:52:55,471 [ERROR] [WA] Fatal error: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 736, in run
+    self._build_driver()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 636, in _build_driver
+    self._driver = webdriver.Chrome(options=opts)
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 358, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 464, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 01:53:01,817 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:53:04,694 [ERROR] [WA] Fatal error: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 736, in run
+    self._build_driver()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 636, in _build_driver
+    self._driver = webdriver.Chrome(options=opts)
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 358, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 464, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 01:53:30,540 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 01:53:33,412 [ERROR] [WA] Fatal error: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 736, in run
+    self._build_driver()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 636, in _build_driver
+    self._driver = webdriver.Chrome(options=opts)
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 358, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 464, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 08:56:56,737 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 08:56:57,223 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 08:57:10,959 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 08:57:10,977 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-1A524173BA
+2026-11-21 08:57:10,979 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-21 08:57:15,904 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-21 08:57:19,294 [ERROR] [WA] Fatal error: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 736, in run
+    self._build_driver()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 636, in _build_driver
+    self._driver = webdriver.Chrome(options=opts)
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 358, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 464, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6072dd655]
+	(No symbol) [0x7ff6071d4790]
+	(No symbol) [0x7ff607042fb3]
+	(No symbol) [0x7ff607878fef]
+	(No symbol) [0x7ff6070578f2]
+	(No symbol) [0x7ff60787498d]
+	(No symbol) [0x7ff6078a40fe]
+	(No symbol) [0x7ff60705c109]
+	(No symbol) [0x7ff60705d433]
+	(No symbol) [0x7ff607777041]
+	(No symbol) [0x7ff607795c76]
+	(No symbol) [0x7ff60778c340]
+	(No symbol) [0x7ff60740c9be]
+	(No symbol) [0x7ff6071e2fa5]
+	(No symbol) [0x7ff6071de2d4]
+	(No symbol) [0x7ff6071de464]
+	(No symbol) [0x7ff6071c731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-21 11:40:36,052 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-21 11:40:36,236 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-21 11:40:51,846 [INFO] [Auth] Successful login: @sreeshanth
+2026-11-21 11:40:51,864 [INFO] [Boot] Authenticated: @sreeshanth [Student (Pro)]  token=TOK-D1AD9FD385
+2026-11-21 11:40:51,866 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-23 12:29:47,902 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-23 12:29:48,367 [INFO] [Auth] Loaded 3 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-23 12:31:21,490 [WARNING] [Auth] Failed login for 'sreeshanth'. 4 attempt(s) left.
+2026-11-23 12:31:22,693 [WARNING] [Auth] Failed login for 'sreeshanth'. 3 attempt(s) left.
+2026-11-23 12:31:23,338 [WARNING] [Auth] Failed login for 'sreeshanth'. 2 attempt(s) left.
+2026-11-23 12:31:23,510 [WARNING] [Auth] Failed login for 'sreeshanth'. 1 attempt(s) left.
+2026-11-23 12:31:23,757 [WARNING] [Auth] Failed login for 'sreeshanth'. 0 attempt(s) left.
+2026-11-23 12:32:49,831 [INFO] [Boot] Authenticated: @chintu [Student (Pro)]  token=TOK-4D782091DB
+2026-11-23 12:32:49,833 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-23 12:35:03,273 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-23 12:35:03,476 [INFO] [Auth] Loaded 4 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-23 12:35:18,442 [INFO] [Auth] Successful login: @chintu
+2026-11-23 12:35:18,453 [INFO] [Boot] Authenticated: @chintu [Student (Pro)]  token=TOK-91F854FAC3
+2026-11-23 12:35:18,456 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-23 12:35:33,500 [INFO] [Settings] Saved.
+2026-11-23 12:35:33,502 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-23 12:35:35,722 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-23 12:35:48,700 [ERROR] [WA] Fatal error: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff69742d655]
+	(No symbol) [0x7ff697324790]
+	(No symbol) [0x7ff697192fb3]
+	(No symbol) [0x7ff6979c8fef]
+	(No symbol) [0x7ff6971a78f2]
+	(No symbol) [0x7ff6979c498d]
+	(No symbol) [0x7ff6979f40fe]
+	(No symbol) [0x7ff6971ac109]
+	(No symbol) [0x7ff6971ad433]
+	(No symbol) [0x7ff6978c7041]
+	(No symbol) [0x7ff6978e5c76]
+	(No symbol) [0x7ff6978dc340]
+	(No symbol) [0x7ff69755c9be]
+	(No symbol) [0x7ff697332fa5]
+	(No symbol) [0x7ff69732e2d4]
+	(No symbol) [0x7ff69732e464]
+	(No symbol) [0x7ff69731731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 736, in run
+    self._build_driver()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 636, in _build_driver
+    self._driver = webdriver.Chrome(options=opts)
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 358, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 464, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff69742d655]
+	(No symbol) [0x7ff697324790]
+	(No symbol) [0x7ff697192fb3]
+	(No symbol) [0x7ff6979c8fef]
+	(No symbol) [0x7ff6971a78f2]
+	(No symbol) [0x7ff6979c498d]
+	(No symbol) [0x7ff6979f40fe]
+	(No symbol) [0x7ff6971ac109]
+	(No symbol) [0x7ff6971ad433]
+	(No symbol) [0x7ff6978c7041]
+	(No symbol) [0x7ff6978e5c76]
+	(No symbol) [0x7ff6978dc340]
+	(No symbol) [0x7ff69755c9be]
+	(No symbol) [0x7ff697332fa5]
+	(No symbol) [0x7ff69732e2d4]
+	(No symbol) [0x7ff69732e464]
+	(No symbol) [0x7ff69731731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-23 12:36:32,695 [INFO] [Monitor] Starting for group: 'Abc'
+2026-11-23 12:36:35,768 [ERROR] [WA] Fatal error: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff69742d655]
+	(No symbol) [0x7ff697324790]
+	(No symbol) [0x7ff697192fb3]
+	(No symbol) [0x7ff6979c8fef]
+	(No symbol) [0x7ff6971a78f2]
+	(No symbol) [0x7ff6979c498d]
+	(No symbol) [0x7ff6979f40fe]
+	(No symbol) [0x7ff6971ac109]
+	(No symbol) [0x7ff6971ad433]
+	(No symbol) [0x7ff6978c7041]
+	(No symbol) [0x7ff6978e5c76]
+	(No symbol) [0x7ff6978dc340]
+	(No symbol) [0x7ff69755c9be]
+	(No symbol) [0x7ff697332fa5]
+	(No symbol) [0x7ff69732e2d4]
+	(No symbol) [0x7ff69732e464]
+	(No symbol) [0x7ff69731731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+Traceback (most recent call last):
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 736, in run
+    self._build_driver()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\test.py", line 636, in _build_driver
+    self._driver = webdriver.Chrome(options=opts)
+                   ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 358, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 464, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\uppul\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created
+from unknown error: cannot create default profile directory; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff69742d655]
+	(No symbol) [0x7ff697324790]
+	(No symbol) [0x7ff697192fb3]
+	(No symbol) [0x7ff6979c8fef]
+	(No symbol) [0x7ff6971a78f2]
+	(No symbol) [0x7ff6979c498d]
+	(No symbol) [0x7ff6979f40fe]
+	(No symbol) [0x7ff6971ac109]
+	(No symbol) [0x7ff6971ad433]
+	(No symbol) [0x7ff6978c7041]
+	(No symbol) [0x7ff6978e5c76]
+	(No symbol) [0x7ff6978dc340]
+	(No symbol) [0x7ff69755c9be]
+	(No symbol) [0x7ff697332fa5]
+	(No symbol) [0x7ff69732e2d4]
+	(No symbol) [0x7ff69732e464]
+	(No symbol) [0x7ff69731731c]
+	(No symbol) [0x7ff99445dda7]
+	(No symbol) [0x7ff9958d9c5c]
+
+2026-11-30 11:44:30,164 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-30 11:44:30,588 [INFO] [Auth] Loaded 4 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-30 11:45:27,927 [WARNING] [Auth] Failed login for 'chintu'. 4 attempt(s) left.
+2026-11-30 11:45:29,510 [WARNING] [Auth] Failed login for 'chintu'. 3 attempt(s) left.
+2026-11-30 11:45:37,672 [WARNING] [Auth] Failed login for 'chintu'. 2 attempt(s) left.
+2026-11-30 11:45:49,627 [WARNING] [Auth] Failed login for 'chintu'. 1 attempt(s) left.
+2026-11-30 11:45:58,400 [INFO] [Auth] Successful login: @chintu
+2026-11-30 11:45:58,424 [INFO] [Boot] Authenticated: @chintu [Student (Pro)]  token=TOK-EA910226B2
+2026-11-30 11:45:58,425 [INFO] [AI] No Gemini SDK installed — running in demo mode.
+2026-11-30 12:35:36,136 [INFO] [Boot] Log file: C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\bot.log
+2026-11-30 12:35:36,456 [INFO] [Auth] Loaded 4 account(s) from C:\Users\uppul\OneDrive\Documents\whatsapp assignment bot\users_db.json
+2026-11-30 12:35:45,366 [INFO] [Boot] Login cancelled — exiting.

@@ -1,0 +1,19 @@
+# WhatsApp Assignment Bot — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Core AI SDK (choose one; google-genai is preferred) ────────────────────────
+google-genai>=0.8.0           # Preferred: new unified SDK
+# google-generativeai>=0.8.0  # Legacy SDK (uncomment if google-genai unavailable)
+
+# ── WhatsApp Web automation ────────────────────────────────────────────────────
+selenium>=4.18.1              # Browser automation for WhatsApp Web
+webdriver-manager>=4.0.1     # Auto-downloads matching ChromeDriver
+
+# ── Desktop notifications ──────────────────────────────────────────────────────
+plyer>=2.1.0                  # Cross-platform desktop notifications (optional)
+
+# ── System tray icon (optional) ────────────────────────────────────────────────
+pystray>=0.19.5               # System tray icon support
+Pillow>=10.0.0                # Required by pystray for tray icon image
+
+# ── All others (hashlib, tkinter, json, threading, etc.) are stdlib — no install needed ──
